@@ -1,4 +1,4 @@
-1. Click on `Items`
+1. Open the `Items` dropdown menu in the navigation bar and click on `Items`
 
    ![](https://i.imgur.com/g4KbSjN.png)
 1.
