@@ -1,4 +1,4 @@
-1.
+1. Click on `Items`
 
    ![](https://i.imgur.com/g4KbSjN.png)
 1.
