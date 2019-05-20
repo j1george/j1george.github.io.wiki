@@ -4,9 +4,10 @@
 1.
 
    ![](https://i.imgur.com/UfcnVgb.png)
+   ![](https://i.imgur.com/rFn4byy.png)
 1.
-   https://i.imgur.com/rFn4byy.png
-![](https://i.imgur.com/1FgEkeb.png)
+
+   ![](https://i.imgur.com/1FgEkeb.png)
 
 1.
 1.1. ![](https://i.imgur.com/PpmYxb0.png)
