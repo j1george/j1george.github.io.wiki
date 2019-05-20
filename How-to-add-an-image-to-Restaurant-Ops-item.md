@@ -1,9 +1,9 @@
 1.
 
    ![](https://i.imgur.com/g4KbSjN.png)
-
 1.
-1.1. ![](https://i.imgur.com/g4KbSjN.png)
+
+   ![](https://i.imgur.com/g4KbSjN.png)
 
 1.
 1.1. ![](https://i.imgur.com/UfcnVgb.png)
