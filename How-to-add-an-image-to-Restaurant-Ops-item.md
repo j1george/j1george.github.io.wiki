@@ -10,3 +10,6 @@
 1. Drag an image into the box
 
    ![](https://i.imgur.com/PpmYxb0.png)
+1. Click ![](https://i.imgur.com/FIv3v89.png) at the bottom of the menu
+
+   ![](https://i.imgur.com/DlqoiB7.png)
